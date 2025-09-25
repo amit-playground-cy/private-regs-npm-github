@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "A project that depends only on too",
   "dependencies": {
-    "@amit-playground-cy/too": "1.0.0"
+    "@amit-playground-cy/foo": "1.0.0"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com/"
